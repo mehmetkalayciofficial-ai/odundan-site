@@ -205,7 +205,12 @@
       height:100vh; height:100svh;
       min-height:600px;
       display:flex; align-items:center; justify-content:center;
-      overflow:hidden; background:#070504;
+      overflow:hidden;
+      /* Fire gradient fallback — shows when video fails to load */
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 100%, rgba(200,60,5,.55) 0%, rgba(120,30,2,.3) 40%, transparent 70%),
+        radial-gradient(ellipse 50% 40% at 50% 100%, rgba(232,88,10,.45) 0%, transparent 55%),
+        #07040200;
     }
     #heroVideo {
       position:absolute;
@@ -221,7 +226,7 @@
       width:100%; height:100%; z-index:1;
       pointer-events:none;
     }
-    @media(max-width:768px) { #flameCanvas { display:none !important; } }
+    /* flameCanvas visible on all screen sizes */
     .hero-vignette {
       position:absolute;
       top:0; left:0; right:0; bottom:0; z-index:2;
@@ -965,7 +970,7 @@
 
       <div class="m-card rv d1">
         <div class="m-visual">
-          <img class="m-photo" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&h=420&fit=crop&q=80" alt="Klasik Lahmacun" loading="lazy">
+          <img class="m-photo" src="odundan-file/images (2).jpeg" alt="Klasik Lahmacun" loading="lazy">
           <div class="m-photo-overlay"></div>
           <div class="m-cat-badge">Klasik</div>
         </div>
@@ -978,7 +983,7 @@
 
       <div class="m-card rv d2">
         <div class="m-visual">
-          <img class="m-photo" src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=600&h=420&fit=crop&q=80" alt="Odundan Özel" loading="lazy">
+          <img class="m-photo" src="odundan-file/images (3).jpeg" alt="Odundan Özel" loading="lazy">
           <div class="m-photo-overlay"></div>
           <div class="m-cat-badge">Özel</div>
         </div>
@@ -991,7 +996,7 @@
 
       <div class="m-card rv d3">
         <div class="m-visual">
-          <img class="m-photo" src="https://images.unsplash.com/photo-1604908177453-7462950a6a3b?w=600&h=420&fit=crop&q=80" alt="Kuzu Kavurmalı" loading="lazy">
+          <img class="m-photo" src="odundan-file/images (4).jpeg" alt="Kuzu Kavurmalı" loading="lazy">
           <div class="m-photo-overlay"></div>
           <div class="m-cat-badge">Kavurma</div>
         </div>
@@ -1016,19 +1021,6 @@
       </div>
 
       <div class="m-card rv d5">
-        <div class="m-visual">
-          <img class="m-photo" src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?w=600&h=420&fit=crop&q=80" alt="Çorba ve Yanlar" loading="lazy">
-          <div class="m-photo-overlay"></div>
-          <div class="m-cat-badge">Yanlar</div>
-        </div>
-        <div class="m-body">
-          <div class="m-cat">Yan Lezzetler</div>
-          <div class="m-name">Çorba & Yanlar</div>
-          <p class="m-desc">Lahmacunun yanında sofrayı tamamlayan özenle hazırlanmış yan lezzetler.</p>
-        </div>
-      </div>
-
-      <div class="m-card rv d6">
         <div class="m-visual">
           <img class="m-photo" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&h=420&fit=crop&q=80" alt="İçecekler ve Tatlılar" loading="lazy">
           <div class="m-photo-overlay"></div>
@@ -1554,8 +1546,6 @@
 
 /* ─────────────── FLAME ANIMATION ─────────────── */
 (function () {
-  // Skip entirely on mobile — canvas is hidden, save CPU/battery
-  if (window.innerWidth <= 768) return;
   const canvas = document.getElementById('flameCanvas');
   if (!canvas) return;
   const ctx    = canvas.getContext('2d');

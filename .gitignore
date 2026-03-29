@@ -1,5 +1,5 @@
-# Large video files
-odundan-file/*.mp4
+# Exclude only the oversized video (128MB — exceeds GitHub limit)
+odundan-file/12701356-uhd_4096_2160_30fps.mp4
 odundan-file/*.mov
 # macOS
 .DS_Store
