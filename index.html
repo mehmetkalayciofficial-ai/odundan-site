@@ -196,15 +196,24 @@
       display:flex; align-items:center; justify-content:center;
       overflow:hidden; background:#070504;
     }
+    #heroVideo {
+      position:absolute; inset:0;
+      width:100%; height:100%;
+      object-fit:cover; z-index:0;
+      opacity:.85;
+    }
     #flameCanvas {
       position:absolute; inset:0;
       width:100%; height:100%; z-index:1;
+      pointer-events:none;
     }
+    @media(max-width:768px) { #flameCanvas { display:none; } }
     .hero-vignette {
       position:absolute; inset:0; z-index:2;
       background:
-        radial-gradient(ellipse 90% 55% at 50% 85%, transparent 0%, rgba(7,5,4,.45) 55%, rgba(7,5,4,.9) 85%),
-        linear-gradient(to bottom, rgba(7,5,4,.75) 0%, transparent 30%, transparent 70%, rgba(7,5,4,.75) 100%);
+        radial-gradient(ellipse 80% 60% at 50% 50%, rgba(0,0,0,.35) 0%, transparent 60%),
+        radial-gradient(ellipse 90% 55% at 50% 85%, transparent 0%, rgba(7,5,4,.55) 50%, rgba(7,5,4,.95) 80%),
+        linear-gradient(to bottom, rgba(7,5,4,.85) 0%, transparent 28%, transparent 65%, rgba(7,5,4,.9) 100%);
     }
     .hero-content {
       position:relative; z-index:3;
@@ -237,20 +246,26 @@
     .hero-eyebrow {
       font-family:var(--fd); font-size:10.5px;
       letter-spacing:5px; color:var(--orange); text-transform:uppercase;
+      text-shadow:0 1px 12px rgba(0,0,0,.95), 0 0 24px rgba(0,0,0,.8);
     }
     .hero-title {
       font-family:var(--fd);
       font-size:clamp(2rem, 5.8vw, 4.2rem);
       font-weight:700; line-height:1.12;
       color:var(--cream); margin-bottom:10px;
-      text-shadow:0 2px 40px rgba(0,0,0,.9);
+      text-shadow:
+        0 2px 6px rgba(0,0,0,1),
+        0 4px 28px rgba(0,0,0,.95),
+        0 8px 60px rgba(0,0,0,.75),
+        0 0 100px rgba(0,0,0,.5);
     }
-    .hero-title em { color:var(--orange); font-style:normal; }
+    .hero-title em { color:var(--orange); font-style:normal; text-shadow:0 0 30px rgba(232,88,10,.6), 0 2px 8px rgba(0,0,0,1); }
     .hero-sub {
       font-size:clamp(1rem, 2.2vw, 1.18rem);
-      color:var(--cream-d); max-width:600px;
+      color:var(--cream); max-width:600px;
       font-style:italic; line-height:1.75;
       margin-bottom:40px;
+      text-shadow:0 1px 8px rgba(0,0,0,1), 0 2px 24px rgba(0,0,0,.9);
     }
     .hero-btns { display:flex; gap:16px; flex-wrap:wrap; justify-content:center; }
     .hero-scroll {
@@ -301,6 +316,7 @@
 
     /* ─── SECTION BASE ────────────────────────────────────────────── */
     .sec { padding:120px 44px; }
+    #franchise { padding-top:72px; }
     .wrap { max-width:1320px; margin:0 auto; }
     .sec-label {
       font-family:var(--fd); font-size:10.5px;
@@ -562,6 +578,20 @@
       text-align:center; max-width:820px;
       margin:0 auto 80px; position:relative;
     }
+    .fr-bigword {
+      font-family:var(--fd);
+      font-size:clamp(3rem, 9vw, 6.5rem);
+      font-weight:700; letter-spacing:0.12em;
+      color:var(--cream);
+      line-height:1; margin-bottom:14px;
+      text-shadow:
+        0 0 40px rgba(232,88,10,.45),
+        0 2px 8px rgba(0,0,0,.6);
+    }
+    .fr-bigword span {
+      color:var(--orange);
+      text-shadow:0 0 50px rgba(232,88,10,.7);
+    }
     .fr-headline {
       font-family:var(--fd);
       font-size:clamp(1.75rem, 4.4vw, 3.1rem);
@@ -816,6 +846,9 @@
 
 <!-- ═══════════════════════════════════════════════════════════ HERO -->
 <section id="hero">
+  <video id="heroVideo" autoplay muted loop playsinline preload="auto">
+    <source src="odundan-file/0329.mp4" type="video/mp4">
+  </video>
   <canvas id="flameCanvas"></canvas>
   <div class="hero-vignette"></div>
   <div class="hero-content">
@@ -1029,6 +1062,7 @@
   <div class="wrap">
     <div class="fr-hero">
       <span class="sec-label rv">Yatırım Fırsatı</span>
+      <div class="fr-bigword rv">FRANCH<span>İ</span>SE</div>
       <h2 class="fr-headline rv d1">
         Güçlü Bir Lezzet Markasına<br>
         <em>Ortak Olun</em>
@@ -1117,10 +1151,17 @@
     <!-- FRANCHISE TESTIMONIALS -->
     <div class="fr-testimonials rv">
       <div style="text-align:center; margin-bottom:52px;">
-        <span class="sec-label">Ortaklarımız Ne Diyor?</span>
-        <h3 class="sec-title md" style="margin-top:8px;">Franchise Deneyimleri</h3>
+        <span class="sec-label">Franchise Ortaklarımızdan</span>
+        <h3 class="sec-title md" style="margin-top:8px;">Gerçek Deneyimler</h3>
         <div class="divider c"></div>
-        <p style="color:var(--cream-d); font-size:.95rem; margin-top:12px; max-width:400px; margin-left:auto; margin-right:auto; line-height:1.75;">Kartı sola sürükleyerek tüm yorumları görün.</p>
+        <p style="color:var(--cream-d); font-size:.95rem; margin-top:14px; max-width:440px; margin-left:auto; margin-right:auto; line-height:1.75;">
+          Odundan franchise ortaklarının deneyimleri.
+        </p>
+        <div style="display:inline-flex; align-items:center; gap:10px; margin-top:16px; padding:8px 20px; border:1px solid rgba(232,88,10,.35); border-radius:40px; background:rgba(232,88,10,.07); color:var(--orange); font-family:var(--fd); font-size:10px; letter-spacing:3px; text-transform:uppercase;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity:.85"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+          Kartları Sürükleyerek Görüntüleyin
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </div>
       </div>
       <div class="tcard-outer">
         <div class="tcard-wrap">
