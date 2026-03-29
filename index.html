@@ -192,24 +192,31 @@
 
     /* ─── HERO ───────────────────────────────────────────────────── */
     #hero {
-      position:relative; height:100vh; min-height:700px;
+      position:relative;
+      /* iOS Safari 100vh includes hidden address bar — svh fixes this */
+      height:100vh; height:100svh;
+      min-height:600px;
       display:flex; align-items:center; justify-content:center;
       overflow:hidden; background:#070504;
     }
     #heroVideo {
-      position:absolute; inset:0;
+      position:absolute;
+      top:0; left:0; right:0; bottom:0; /* no inset shorthand for older Safari */
       width:100%; height:100%;
       object-fit:cover; z-index:0;
       opacity:.85;
+      /* prevent iOS from showing controls or pip */
+      -webkit-mask-image:-webkit-radial-gradient(white,black);
     }
     #flameCanvas {
       position:absolute; inset:0;
       width:100%; height:100%; z-index:1;
       pointer-events:none;
     }
-    @media(max-width:768px) { #flameCanvas { display:none; } }
+    @media(max-width:768px) { #flameCanvas { display:none !important; } }
     .hero-vignette {
-      position:absolute; inset:0; z-index:2;
+      position:absolute;
+      top:0; left:0; right:0; bottom:0; z-index:2;
       background:
         radial-gradient(ellipse 80% 60% at 50% 50%, rgba(0,0,0,.35) 0%, transparent 60%),
         radial-gradient(ellipse 90% 55% at 50% 85%, transparent 0%, rgba(7,5,4,.55) 50%, rgba(7,5,4,.95) 80%),
@@ -807,7 +814,12 @@
       .form-send { font-size: 13px; letter-spacing: 2px; }
     }
     @media (max-width:480px) {
-      .hero-logo { width:120px; }
+      .hero-logo { width:108px; margin-bottom:20px; }
+      .hero-ornament { margin-bottom:12px; }
+      .hero-eyebrow { letter-spacing:3px; font-size:9.5px; }
+      .hero-title { margin-bottom:6px; }
+      .hero-sub { font-size:.9rem; line-height:1.65; margin-bottom:24px; }
+      .hero-scroll { bottom:20px; }
       .fr-benefits { grid-template-columns:1fr; }
     }
   </style>
@@ -846,7 +858,7 @@
 
 <!-- ═══════════════════════════════════════════════════════════ HERO -->
 <section id="hero">
-  <video id="heroVideo" autoplay muted loop playsinline preload="auto">
+  <video id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="metadata" disablepictureinpicture>
     <source src="odundan-file/0329.mp4" type="video/mp4">
   </video>
   <canvas id="flameCanvas"></canvas>
@@ -1490,9 +1502,32 @@
   });
 })();
 
+/* ─────────────── VIDEO AUTOPLAY (iOS fallback) ─────────────── */
+(function () {
+  const vid = document.getElementById('heroVideo');
+  if (!vid) return;
+  // Explicit play() call — needed for iOS Low Power Mode & some Android
+  const tryPlay = () => {
+    const p = vid.play();
+    if (p !== undefined) {
+      p.catch(() => {
+        // Autoplay blocked — hide video, dark background remains
+        vid.style.display = 'none';
+      });
+    }
+  };
+  if (vid.readyState >= 2) { tryPlay(); }
+  else { vid.addEventListener('loadeddata', tryPlay, { once: true }); }
+  // Also handle load errors gracefully
+  vid.addEventListener('error', () => { vid.style.display = 'none'; }, { once: true });
+})();
+
 /* ─────────────── FLAME ANIMATION ─────────────── */
 (function () {
+  // Skip entirely on mobile — canvas is hidden, save CPU/battery
+  if (window.innerWidth <= 768) return;
   const canvas = document.getElementById('flameCanvas');
+  if (!canvas) return;
   const ctx    = canvas.getContext('2d');
   let   W = 0, H = 0, CX = 0, BASE_Y = 0;
 
