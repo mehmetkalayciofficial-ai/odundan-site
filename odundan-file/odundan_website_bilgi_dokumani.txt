@@ -1,0 +1,401 @@
+ODUNDAN - MARKA VE WEBSITE ICERIK BILGI DOKUMANI
+
+Bu doküman, “Odundan” isimli lahmacun markası için hazırlanacak profesyonel web sitesinin içerik mantığını, marka konumunu, iletişim dilini, tasarım yönünü ve sayfa bazlı mesaj önceliklerini tanımlar. Amaç; markayı sıradan bir restoran gibi değil, karakteri olan, güçlü görsel dili bulunan, güven veren ve büyümeye açık bir gastronomi markası olarak konumlandırmaktır.
+
+Site, ateş-köz-fırın hissini taşımalı; ancak bunu abartılı, dağınık veya folklorik bir ağırlığa dönüştürmeden, modern ve profesyonel bir çizgide sunmalıdır. Markanın özü geleneksel pişirme kültüründen beslenirken, sunumu güncel, temiz, premium ve güven verici olmalıdır.
+
+1. MARKA ÖZETİ
+
+Odundan, odun ateşi ve fırın kültürünü merkezine alan, lahmacunu yalnızca bir hızlı tüketim ürünü gibi değil; lezzet, ustalık, malzeme kalitesi ve pişirme geleneğiyle birlikte sunan bir markadır.
+
+Markanın anlatmak istediği temel şey şudur:
+Gerçek lezzet; iyi malzeme, doğru hamur, dengeli iç harç, güçlü fırın ısısı ve ustalıkla ortaya çıkar. Odundan, bu özü modern bir marka diliyle sunan, karakterli ve büyüme potansiyeli taşıyan bir lahmacun markasıdır.
+
+Odundan yalnızca yemek satan bir işletme gibi değil; güçlü mutfak kültürünü modern sunumla birleştiren, hem müşteri deneyimine hem de marka değerine önem veren bir restoran markası gibi konumlandırılmalıdır.
+
+2. MARKANIN KARAKTERİ
+
+Marka karakteri şu kelimeler etrafında şekillenmelidir:
+- sıcak
+- iştah açıcı
+- güven veren
+- usta işi
+- köklü hissettiren
+- modern
+- temiz
+- karakterli
+- yalın ama güçlü
+- franchise’a uygun kurumsallık taşıyan
+
+Marka hissi:
+Odun ateşinin sıcaklığı + taş fırının ustalığı + modern restoran düzeni
+
+Marka, “fazla salaş bir esnaf lokantası” gibi görünmemeli; aynı zamanda “ruhsuz, steril fast food zinciri” gibi de hissettirmemelidir. İkisi arasında dengeli, güçlü ve özgün bir yerde durmalıdır.
+
+3. MARKA TONU VE İLETİŞİM DİLİ
+
+Kullanılacak dil:
+- kurumsal ama samimiyetini kaybetmeyen
+- iştah uyandıran ama abartısız
+- güven veren
+- sade ve net
+- güçlü ama bağırmayan
+- yerel kültürü hissettiren ama klişeye düşmeyen
+- profesyonel ve büyümeye açık
+
+Kaçınılması gerekenler:
+- aşırı sloganvari cümleler
+- boş “efsane lezzet, muhteşem tat” gibi içeriksiz söylemler
+- gereksiz uzun metinler
+- çok arabesk veya çok folklorik bir dil
+- fazla lüks gösterme çabası
+- gerçek veriye dayanmayan kesin yatırım/kazanç vaatleri
+
+Markanın sesi şu hissi vermelidir:
+“İşini bilen, lezzetine güvenen, mutfak disiplinini önemseyen ve büyümeyi profesyonelce düşünen güçlü bir marka.”
+
+4. MARKA KONUMLANDIRMASI
+
+Odundan, klasik bir lahmacuncudan daha fazlası olarak anlatılmalıdır. Markanın merkezinde odun ateşi, fırın kültürü, ustalık ve lezzet standardı bulunur. Ancak web sitesi bunu nostaljiye yaslanarak değil; güçlü marka dili, temiz sunum ve profesyonel yapı ile desteklemelidir.
+
+Konumlandırma eksenleri:
+- odun ateşi ve fırın kültürü
+- ustalık ve üretim disiplini
+- kaliteli malzeme
+- güçlü lezzet deneyimi
+- temiz ve güven veren sunum
+- modern marka duruşu
+- franchise’a uygun işletme modeli
+
+Ana mesaj:
+Odundan, geleneksel fırın lezzetini modern marka anlayışıyla buluşturan; lezzeti, kaliteyi ve operasyonel düzeni aynı çizgide sunan bir lahmacun markasıdır.
+
+5. HEDEF KİTLE
+
+Site metinleri yazılırken hedef kitle şu şekilde düşünülmelidir:
+
+Son tüketici tarafında:
+- kaliteli ve güvenilir lahmacun deneyimi arayan müşteriler
+- geleneksel lezzeti modern ve temiz bir ortamda görmek isteyenler
+- ailece tercih edilebilecek güvenli restoran arayanlar
+- sunuma ve marka hissine önem veren genç ve orta yaş kitle
+- paket servis / restoran / hızlı ama kaliteli öğün arayan kullanıcılar
+
+Franchise tarafında:
+- gıda sektöründe yatırım yapmak isteyen girişimciler
+- güçlü ürün odağı olan konsept arayan yatırımcılar
+- operasyonu yönetilebilir restoran modeli isteyenler
+- kurumsal kimliği olan ama yerel damarı güçlü bir marka arayan iş ortakları
+- büyüme potansiyeli taşıyan, tek üründe uzmanlaşan restoran modeline ilgi duyan yatırımcılar
+
+6. WEB SİTESİNİN GENEL AMACI
+
+Bu web sitesi yalnızca restoranı tanıtmamalı; aynı zamanda markanın karakterini, lezzet anlayışını ve büyüme vizyonunu yansıtmalıdır.
+
+Sitenin ana hedefleri:
+- Odundan markasını güçlü ve profesyonel göstermek
+- ürünün iştah uyandırıcı yönünü öne çıkarmak
+- odun ateşi / fırın kültürünü görsel ve metinsel olarak hissettirmek
+- menüyü net ve çekici biçimde sunmak
+- marka hikâyesi ve lezzet yaklaşımını anlatmak
+- franchise alanını güven veren bir yatırım sayfasına dönüştürmek
+- ziyaretçiyi iletişim kurmaya yönlendirmek
+
+7. TASARIM HİSSİ VE GÖRSEL DÜNYA
+
+Claude’un anlaması gereken tasarım hissi:
+
+Genel his:
+- premium
+- sıcak
+- karakterli
+- iştah açıcı
+- modern
+- profesyonel
+- minimal ama ruhsuz değil
+- geleneksel detayları modern çizgide kullanan
+
+Renk paleti yönü:
+- köz siyahı
+- antrasit / kömür tonları
+- alev turuncusu
+- bakır / kiremit / sıcak kırmızı vurgular
+- açık zemin gerekiyorsa kırık krem veya hafif sıcak bej destek tonları
+
+Görsel dil:
+- fırın ısısı hissi
+- köz dokusu
+- odun / taş fırın çağrışımı
+- dumanı doğrudan kullanmak yerine sıcaklık ve derinlik hissi
+- etnik / yöresel desenler çok kontrollü ve zarif kullanılmalı
+- dede çorbadaki gibi Anadolu esintili desenler olabilir ama arka planda çok hafif, premium ve minimal uygulanmalı
+- desenler ana içerikle yarışmamalı
+- fotoğraflar iştah uyandırıcı, yakın plan, dokulu ve sıcak olmalı
+- ürün görselleri aşırı filtreli görünmemeli
+- tipografi güçlü, okunaklı ve premium hisli olmalı
+
+Site asla şu hisleri vermemeli:
+- ucuz kebapçı sitesi
+- çok kalabalık restoran tasarımı
+- eski moda ve amatör menü sitesi
+- fazla parlak, kırmızıya boğulmuş fast food sayfası
+
+8. SAYFA YAPISI
+
+Sitede şu temel sayfalar bulunmalı:
+- Ana Sayfa
+- Hakkımızda
+- Menümüz
+- Franchise
+- İletişim
+
+9. ANA SAYFA
+
+Ana sayfa güçlü bir ilk izlenim bırakmalıdır. Hem ürün iştahını hem de marka kalitesini aynı anda göstermelidir.
+
+9.1 HERO ALANI
+
+Ana başlık önerisi:
+Odun Ateşinin Karakteri, Ustalığın Lezzeti
+
+Alternatif başlıklar:
+- Lahmacunun En Sıcak Hali
+- Ateşten Gelen Lezzet
+- Fırından Gelen Gerçek Tat
+- Odun Ateşinde, Usta Dokunuşuyla
+
+Alt metin önerisi:
+Odundan, odun ateşi ve taş fırın kültürünü modern bir marka anlayışıyla buluşturarak; lahmacunu lezzet, kalite ve ustalık odağında yeniden yorumlar. Her ürünümüzde güçlü malzeme seçimi, dengeli tarif ve özenli pişirme anlayışı ön plandadır.
+
+Buton önerileri:
+- Menüyü İncele
+- Franchise Bilgisi Al
+- Bizimle İletişime Geç
+
+Hero alanında verilmek istenen his:
+İştah + kalite + sıcaklık + güven + karakter
+
+9.2 KISA MARKA TANITIM ALANI
+
+Metin önerisi:
+Odundan, odun ateşinin verdiği eşsiz pişirme karakterini modern restoran deneyimiyle bir araya getiren özel bir lahmacun markasıdır. Ürün kalitesinden sunum diline, mutfak yaklaşımından marka duruşuna kadar her detay; lezzeti daha güçlü, deneyimi daha unutulmaz kılmak için düşünülür.
+
+9.3 NEDEN ODUNDAN
+
+Başlık:
+Neden Odundan?
+
+Maddeler:
+- Odun ateşi ve fırın kültüründen gelen karakterli lezzet
+- Ustalık ve tarif dengesini ön planda tutan üretim anlayışı
+- Kalite ve hijyen odağında güven veren sunum
+- Modern ama sıcak marka deneyimi
+- Büyümeye uygun, güçlü konsept yapısı
+
+9.4 ÖNE ÇIKAN ÜRÜNLER
+
+Bu alanda menüden belirli ürünler öne çıkarılabilir. Kullanılacak ürün isimleri gerçek menüye göre güncellenebilir.
+
+Örnek metin:
+Ustalıkla hazırlanan lahmacun çeşitleri, özenle seçilen malzemeler ve sıcak fırın dokunuşuyla Odundan menüsü; hem geleneksel damak zevkine hem de güncel beklentilere hitap eden güçlü bir lezzet deneyimi sunar.
+
+10. HAKKIMIZDA SAYFASI
+
+Bu sayfa, markanın hikâyesini ve yaklaşımını anlatmalıdır. Duygusal olabilir ama aşırı dramatik olmamalıdır.
+
+Giriş metni önerisi:
+Odundan, lahmacunu yalnızca bir ürün olarak değil; ateş, emek, denge ve ustalıkla kurulan güçlü bir lezzet kültürü olarak görür. Markamızın temelinde, odun ateşinin kattığı karakteri, kaliteli malzemeyi ve özenli üretim anlayışını modern bir marka kimliğiyle buluşturma fikri yer alır.
+
+Devam metni önerisi:
+Bizim için iyi bir lahmacun; yalnızca lezzetli olmasıyla değil, her seferinde aynı özeni ve kaliteyi hissettirmesiyle değerlidir. Bu nedenle ürün standardından mutfak disiplinine, sunumdan marka deneyimine kadar her aşamayı bir bütün olarak ele alıyoruz. Odundan, gelenekten beslenen ama bugünün beklentilerini bilen; sıcak, güçlü ve profesyonel bir restoran markasıdır.
+
+Ek paragraf önerisi:
+Lezzete yaklaşımımız sade ama nettir: iyi malzeme, doğru oran, güçlü fırın ısısı ve usta eli. Bu yaklaşım, markamızın hem mutfakta hem de müşteri deneyiminde temel çizgisini oluşturur.
+
+11. MENÜMÜZ SAYFASI
+
+Menü sayfası sade, iştah açıcı ve okunaklı olmalıdır. Çok karmaşık olmamalı; ürünler kategorik ve düzenli sunulmalıdır.
+
+Menü sayfası giriş metni:
+Odundan menüsü, odun ateşi ve fırın kültürünün lezzet gücünü modern sunumla bir araya getirir. Her ürün; malzeme kalitesi, tarif dengesi ve sıcak servis anlayışıyla hazırlanır.
+
+Menü kategorileri örnek olarak:
+- Klasik Lahmacunlar
+- Özel Lahmacun Çeşitleri
+- Yan Lezzetler
+- İçecekler
+- Tatlılar
+
+Ürün açıklamaları yazılırken dikkat edilmesi gerekenler:
+- kısa olmalı
+- iştah uyandırmalı
+- gereksiz uzun tarif anlatımına kaçmamalı
+- kalite ve lezzet hissi vermeli
+- sade ama etkili olmalı
+
+Örnek ürün açıklama tonları:
+- İnce hamur, dengeli iç harç ve odun ateşinin güçlü dokunuşu.
+- Sıcak servis, karakterli lezzet ve ustalıkla hazırlanan özel tarif.
+- Geleneksel lezzeti modern sunumla buluşturan güçlü bir yorum.
+
+12. FRANCHISE SAYFASI
+
+Bu sayfa markanın en kritik kurumsal alanlarından biridir. Amacı, yatırımcıya “bu marka büyümeye uygun, düzenli, karakterli ve potansiyel taşıyan bir yapı” hissi vermektir.
+
+ÖNEMLİ NOT:
+Franchise sayfasında doğrulanmamış net kâr, ciro veya yatırım geri dönüşü rakamları yazılmamalıdır. Bunun yerine profesyonel, güçlü ve ikna edici bir yatırım dili kullanılmalı; kârlılık potansiyeli, ürün odağı, operasyonel verimlilik, marka karakteri ve ölçeklenebilir yapı öne çıkarılmalıdır. Eğer ileride gerçek rakamlar verilecekse, bunlar ayrıca güncellenebilir.
+
+12.1 FRANCHISE HERO ALANI
+
+Başlık önerileri:
+- Güçlü Bir Lezzet Markasına Ortak Olun
+- Karakterli Bir Konsepti Birlikte Büyütelim
+- Odundan Franchise ile Güçlü Bir Yatırım Modeli
+- Lezzeti Güçlü, Yapısı Büyümeye Uygun Bir Marka
+
+Alt metin önerisi:
+Odundan Franchise, odun ateşi ve fırın kültürü etrafında şekillenen güçlü bir ürün odağını; modern marka dili, operasyonel düzen ve büyüme potansiyeliyle bir araya getirir. Lezzeti kadar yapısıyla da güven veren bu konsept, sürdürülebilir ve profesyonel bir yatırım modeli sunmayı hedefler.
+
+12.2 FRANCHISE GİRİŞ METNİ
+
+Metin önerisi:
+Bugünün yeme-içme sektöründe güçlü markalar yalnızca iyi ürün sunanlar değil; aynı zamanda standardı koruyabilen, operasyonu yönetilebilir kılan ve farklı lokasyonlarda aynı kaliteyi sürdürebilen yapılardır. Odundan, tam da bu anlayışla şekillenen; lezzet gücünü marka disipliniyle destekleyen bir franchise modeli geliştirmeyi hedefler.
+
+12.3 YATIRIMCIYA SUNULAN DEĞER
+
+Başlık:
+Neden Odundan Franchise?
+
+Açıklama:
+Odundan Franchise modeli; karakterli ürün yapısı, net marka dili, yüksek talep görebilecek ana ürün odağı ve kontrollü işletme mantığıyla yatırımcılar için dikkat çekici bir fırsat sunar. Amaç, yalnızca yeni şubeler açmak değil; her lokasyonda markanın lezzet standardını, sunum kalitesini ve müşteri deneyimini aynı çizgide sürdürebilmektir.
+
+Maddeler:
+- Güçlü ana ürün odağı sayesinde daha net operasyon yapısı
+- Geleneksel lezzeti modern markalaşma ile birleştiren özgün konsept
+- Fark edilir ve akılda kalıcı marka kimliği
+- Doğru planlandığında yüksek talep oluşturabilecek ürün kategorisi
+- Büyümeye ve şubeleşmeye uygun kurumsal temel
+- Standartlaştırılabilir üretim ve sunum mantığı
+- Hem restoran hem paket servis potansiyeline uygun yapı
+- Güven veren ve sürdürülebilir marka algısı
+
+12.4 KÂRLILIK VE OPERASYONEL GÜÇ DİLİ
+
+Başlık:
+Verimli ve Yönetilebilir Bir İş Modeli
+
+Metin önerisi:
+Tek üründe uzmanlaşan ve güçlü talep yaratabilen markalar, doğru operasyon planıyla yüksek verimlilik potansiyeli taşır. Odundan Franchise yapısı; ürün odağının netliği, mutfak akışının sadeleştirilebilir olması, marka algısının güçlü kurulabilmesi ve müşteri tarafında tekrar tercih yaratabilecek lezzet deneyimi sayesinde yatırımcı için sürdürülebilir bir işletme zemini oluşturmayı amaçlar.
+
+Ek paragraf:
+Burada vurgulanması gereken nokta, kısa vadeli iddialı vaatler değil; sağlam ürün, doğru sistem, marka standardı ve uzun vadeli büyüme yaklaşımıdır. Odundan, profesyonel bir franchise yapılanmasında bu dengeyi koruyan bir marka olarak konumlanmalıdır.
+
+12.5 DESTEK ALANLARI
+
+Başlık:
+Franchise Sürecinde Sağlanan Destekler
+
+Örnek maddeler:
+- Marka kimliği ve kurumsal yönlendirme
+- Konsept ve şube deneyimi standardı
+- Açılış öncesi genel planlama desteği
+- Menü ve ürün sunum standardı
+- Görsel iletişim ve marka dili desteği
+- Operasyonel yapı kurgusu
+- Pazarlama ve dijital görünürlük yönlendirmesi
+- Sürdürülebilir marka bütünlüğü
+
+12.6 DOĞRU İŞ ORTAĞI PROFİLİ
+
+Başlık:
+Kimlerle Büyümek İstiyoruz?
+
+Metin önerisi:
+Odundan Franchise, yalnızca şube sayısını artırmayı değil; markanın değerini doğru temsil edecek iş ortaklarıyla sürdürülebilir bir büyüme kurmayı hedefler. Bu nedenle marka disiplini, kalite anlayışı, müşteri deneyimi ve operasyonel sorumluluk konusunda güçlü yaklaşım sergileyen yatırımcılarla ilerlemek esastır.
+
+12.7 FRANCHISE ÇAĞRI ALANI
+
+Başlık:
+Odundan ile Güçlü Bir Yatırım Yolculuğuna Başlayın
+
+Metin önerisi:
+Geleneksel lezzeti güçlü bir marka yapısıyla büyütmek isteyen yatırımcılar için Odundan; karakterli, dikkat çekici ve profesyonel bir franchise altyapısı sunmayı hedefler. Franchise süreci hakkında detaylı bilgi almak için bizimle iletişime geçebilirsiniz.
+
+Buton önerileri:
+- Franchise Başvurusu Yap
+- Detaylı Bilgi Al
+- Bizimle İletişime Geç
+
+13. İLETİŞİM SAYFASI
+
+İletişim sayfası sade ve güven veren bir yapıda olmalıdır.
+
+Başlık önerisi:
+Bizimle İletişime Geçin
+
+Açıklama:
+Odundan hakkında detaylı bilgi almak, menümüzü incelemek, franchise süreciyle ilgili görüşmek veya iş birliği taleplerinizi iletmek için bizimle iletişime geçebilirsiniz.
+
+Form alanları:
+- Ad Soyad
+- Telefon
+- E-posta
+- Konu
+- Mesaj
+
+İletişim sayfasında bulunabilecek ek alanlar:
+- adres
+- telefon
+- e-posta
+- çalışma saatleri
+- varsa harita
+- varsa sosyal medya bağlantıları
+
+14. FOOTER YAPISI
+
+Footer profesyonel ve temiz olmalıdır.
+
+İçerik yapısı:
+- kısa marka tanımı
+- hızlı menü
+- menü / franchise / iletişim kısayolları
+- iletişim bilgileri
+- sosyal medya ikonları
+- telif alt notu
+
+Footer kısa marka metni önerisi:
+Odundan, odun ateşi ve fırın kültürünü modern marka anlayışıyla buluşturan karakterli bir lahmacun markasıdır.
+
+15. YAZIM VE METİN KURALLARI
+
+Claude içerikleri yazarken şu prensiplere uymalı:
+- Metinler profesyonel olmalı
+- Fazla uzun paragraflardan kaçınılmalı
+- İştah duygusu kontrollü verilmelidir
+- Her başlık kendi amacına hizmet etmelidir
+- Gereksiz tekrar olmamalı
+- Marka duygusu ilk bakışta hissedilmelidir
+- Franchise kısmı çok güçlü yazılmalı ama gerçek dışı rakamlar verilmemelidir
+- Modern, sıcak ve premium restoran markası hissi korunmalıdır
+- Geleneksel öğeler çağdaş tasarımla dengelenmelidir
+
+16. TEKNİK VE YAPISAL NOTLAR
+
+- Site mobilde güçlü görünmeli
+- Sayfalar çok kalabalık olmamalı
+- Hero alanları güçlü tipografi taşımalı
+- Arka plan desenleri çok yoğun kullanılmamalı
+- Renkler iştah açıcı ama sofistike olmalı
+- Ürün görselleri büyük ve kaliteli kullanılmalı
+- Franchise sayfası yatırım sunumu ciddiyetinde hazırlanmalı
+- Menü sayfası kolay taranmalı
+- Hakkımızda sayfası marka karakterini hissettirmeli
+- İletişim alanı güven ve erişilebilirlik hissi vermeli
+
+17. SON TALİMAT
+
+Bu web sitesi, “lahmacun satışı yapan sıradan bir restoran sitesi” gibi görünmemelidir. Odundan, odun ateşinden beslenen karakterli lezzet dünyasını; modern, profesyonel ve büyümeye açık bir marka diliyle sunmalıdır. Tasarım ve metinler birlikte çalışarak şu algıyı oluşturmalıdır:
+
+“Bu marka hem lezzet tarafında güçlü, hem de marka değeri yüksek, ciddiyetle düşünülmüş ve franchise’a uygun bir yapı taşıyor.”
+
+Claude, bu dokümana göre web sitesini tasarlarken hem iştah uyandıran hem de kurumsal güven veren bir çizgide ilerlemelidir. Özellikle franchise sayfası, yatırımcıyı etkileyecek kadar güçlü; ama abartıdan uzak, akıllı ve profesyonel bir dille hazırlanmalıdır.

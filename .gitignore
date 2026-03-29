@@ -1,0 +1,5 @@
+# Large video files
+odundan-file/*.mp4
+odundan-file/*.mov
+# macOS
+.DS_Store
