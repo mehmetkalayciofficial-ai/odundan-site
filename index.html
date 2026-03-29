@@ -11,19 +11,19 @@
   <style>
     /* ─── TOKENS ─────────────────────────────────────────────────── */
     :root {
-      --bg:           #07050302;
-      --bg-deep:      #080604;
-      --bg-surface:   #0E0A06;
-      --bg-card:      #161008;
-      --bg-card-h:    #1E1610;
+      --bg:           #0C0804;
+      --bg-deep:      #120E08;
+      --bg-surface:   #1A1208;
+      --bg-card:      #221810;
+      --bg-card-h:    #2E2016;
       --orange:       #E8580A;
       --orange-hi:    #FF6B1A;
       --amber:        #F5A520;
-      --cream:        #F0E6D3;
-      --cream-d:      #B8A898;
-      --muted:        #7A6A5A;
-      --border:       rgba(232,88,10,.16);
-      --border-s:     rgba(232,88,10,.38);
+      --cream:        #F5EEE0;
+      --cream-d:      #CCBDAB;
+      --muted:        #9A8B7A;
+      --border:       rgba(232,88,10,.22);
+      --border-s:     rgba(232,88,10,.45);
       --glow-s: 0 0 18px rgba(232,88,10,.22);
       --glow-m: 0 0 38px rgba(232,88,10,.28);
       --glow-l: 0 0 70px rgba(232,88,10,.32);
@@ -33,6 +33,14 @@
       --fb: 'EB Garamond', serif;
     }
 
+    /* ─── GLOBAL EMBER CANVAS ───────────────────────────────────── */
+    #bgEmbers {
+      position:fixed; inset:0;
+      width:100%; height:100%;
+      pointer-events:none;
+      z-index:0;
+    }
+
     /* ─── RESET ──────────────────────────────────────────────────── */
     *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
     html { scroll-behavior: smooth; }
@@ -40,8 +48,8 @@
       background: var(--bg-deep);
       color: var(--cream);
       font-family: var(--fb);
-      font-size: 17px;
-      line-height: 1.75;
+      font-size: 18px;
+      line-height: 1.8;
       overflow-x: hidden;
     }
     img { display:block; max-width:100%; }
@@ -491,23 +499,24 @@
       box-shadow:var(--glow-s), 0 28px 50px rgba(0,0,0,.55);
     }
     .m-visual {
-      height:198px; position:relative; overflow:hidden;
-      display:flex; align-items:center; justify-content:center;
+      height:210px; position:relative; overflow:hidden;
     }
-    .m-visual-bg { position:absolute; inset:0; }
-    .m-visual-name {
-      position:absolute; font-family:var(--fd);
-      font-size:3.8rem; font-weight:900;
-      color:rgba(232,88,10,.06); letter-spacing:2px;
-      user-select:none; white-space:nowrap;
-      top:50%; left:50%; transform:translate(-50%,-50%);
-      transition:color var(--t);
+    .m-photo {
+      position:absolute; inset:0;
+      width:100%; height:100%; object-fit:cover;
+      transition:transform .65s var(--ease);
     }
-    .m-card:hover .m-visual-name { color:rgba(232,88,10,.12); }
-    .m-visual-glow {
-      position:absolute; width:80px; height:80px;
-      background:radial-gradient(circle, rgba(232,88,10,.18), transparent);
-      top:50%; left:50%; transform:translate(-50%,-50%);
+    .m-card:hover .m-photo { transform:scale(1.08); }
+    .m-photo-overlay {
+      position:absolute; inset:0;
+      background:linear-gradient(to bottom, rgba(10,6,2,.08) 0%, rgba(10,6,2,.62) 100%);
+    }
+    .m-cat-badge {
+      position:absolute; bottom:12px; left:14px;
+      font-family:var(--fd); font-size:9px; letter-spacing:3px;
+      color:var(--cream); text-transform:uppercase;
+      background:rgba(232,88,10,.75); padding:4px 10px;
+      z-index:1;
     }
     .m-body { padding:26px 22px; }
     .m-cat {
@@ -826,6 +835,9 @@
 </head>
 <body>
 
+<!-- global ember canvas — fixed behind everything -->
+<canvas id="bgEmbers"></canvas>
+
 <!-- ═══════════════════════════════════════════════════════════ NAV -->
 <nav id="nav">
   <div class="nav-inner">
@@ -953,9 +965,9 @@
 
       <div class="m-card rv d1">
         <div class="m-visual">
-          <div class="m-visual-bg" style="background:linear-gradient(155deg, #2A0A00 0%, #1A0600 45%, #0E0400 100%);"></div>
-          <div class="m-visual-name">KLASİK</div>
-          <div class="m-visual-glow" style="background:radial-gradient(circle, rgba(220,80,10,.22), transparent);"></div>
+          <img class="m-photo" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&h=420&fit=crop&q=80" alt="Klasik Lahmacun" loading="lazy">
+          <div class="m-photo-overlay"></div>
+          <div class="m-cat-badge">Klasik</div>
         </div>
         <div class="m-body">
           <div class="m-cat">Klasik Lahmacunlar</div>
@@ -966,9 +978,9 @@
 
       <div class="m-card rv d2">
         <div class="m-visual">
-          <div class="m-visual-bg" style="background:linear-gradient(155deg, #3D1400 0%, #250A00 45%, #110400 100%);"></div>
-          <div class="m-visual-name">ÖZEL</div>
-          <div class="m-visual-glow" style="background:radial-gradient(circle, rgba(245,140,20,.2), transparent);"></div>
+          <img class="m-photo" src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=600&h=420&fit=crop&q=80" alt="Odundan Özel" loading="lazy">
+          <div class="m-photo-overlay"></div>
+          <div class="m-cat-badge">Özel</div>
         </div>
         <div class="m-body">
           <div class="m-cat">Özel Lahmacun Çeşitleri</div>
@@ -979,9 +991,9 @@
 
       <div class="m-card rv d3">
         <div class="m-visual">
-          <div class="m-visual-bg" style="background:linear-gradient(155deg, #2D0A08 0%, #1C0500 45%, #0E0400 100%);"></div>
-          <div class="m-visual-name">KAVURMA</div>
-          <div class="m-visual-glow" style="background:radial-gradient(circle, rgba(200,60,20,.2), transparent);"></div>
+          <img class="m-photo" src="https://images.unsplash.com/photo-1604908177453-7462950a6a3b?w=600&h=420&fit=crop&q=80" alt="Kuzu Kavurmalı" loading="lazy">
+          <div class="m-photo-overlay"></div>
+          <div class="m-cat-badge">Kavurma</div>
         </div>
         <div class="m-body">
           <div class="m-cat">Özel Lahmacun Çeşitleri</div>
@@ -992,9 +1004,9 @@
 
       <div class="m-card rv d4">
         <div class="m-visual">
-          <div class="m-visual-bg" style="background:linear-gradient(155deg, #1A1E00 0%, #0F1200 45%, #080A00 100%);"></div>
-          <div class="m-visual-name">SEBZELİ</div>
-          <div class="m-visual-glow" style="background:radial-gradient(circle, rgba(120,160,20,.14), transparent);"></div>
+          <img class="m-photo" src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&h=420&fit=crop&q=80" alt="Sebzeli Lahmacun" loading="lazy">
+          <div class="m-photo-overlay"></div>
+          <div class="m-cat-badge">Sebzeli</div>
         </div>
         <div class="m-body">
           <div class="m-cat">Özel Lahmacun Çeşitleri</div>
@@ -1005,9 +1017,9 @@
 
       <div class="m-card rv d5">
         <div class="m-visual">
-          <div class="m-visual-bg" style="background:linear-gradient(155deg, #1C1000 0%, #120A00 45%, #080400 100%);"></div>
-          <div class="m-visual-name">YAN</div>
-          <div class="m-visual-glow" style="background:radial-gradient(circle, rgba(180,120,20,.16), transparent);"></div>
+          <img class="m-photo" src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?w=600&h=420&fit=crop&q=80" alt="Çorba ve Yanlar" loading="lazy">
+          <div class="m-photo-overlay"></div>
+          <div class="m-cat-badge">Yanlar</div>
         </div>
         <div class="m-body">
           <div class="m-cat">Yan Lezzetler</div>
@@ -1018,9 +1030,9 @@
 
       <div class="m-card rv d6">
         <div class="m-visual">
-          <div class="m-visual-bg" style="background:linear-gradient(155deg, #1A0E00 0%, #110800 45%, #080400 100%);"></div>
-          <div class="m-visual-name">İÇECEK</div>
-          <div class="m-visual-glow" style="background:radial-gradient(circle, rgba(232,88,10,.12), transparent);"></div>
+          <img class="m-photo" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&h=420&fit=crop&q=80" alt="İçecekler ve Tatlılar" loading="lazy">
+          <div class="m-photo-overlay"></div>
+          <div class="m-cat-badge">İçecek</div>
         </div>
         <div class="m-body">
           <div class="m-cat">İçecekler & Tatlılar</div>
@@ -1333,19 +1345,19 @@
 /* ─────────────── TESTIMONIAL SHUFFLE ─────────────── */
 (function () {
   const data = [
-    { img: 15, stars: 5,
+    { avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=128&h=128&fit=crop&crop=face&q=80", stars: 5,
       quote: "Süreci başından sonuna çok profesyonel yönettiler. Açılış desteğinden operasyona kadar her adımda yanımdaydılar. Doğru bir karar verdiğimi ilk haftadan anladım.",
       author: "Murat D.", role: "Franchise Ortağı — Ankara" },
-    { img: 22, stars: 5,
+    { avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=128&h=128&fit=crop&crop=face&q=80", stars: 5,
       quote: "Ürünün gücü müşteri kitlesi oluşturmayı çok kolaylaştırdı. Marka bilinirliği zaten var, biz onu taşıdık. Operasyon yönetilebilir, sistem net.",
       author: "Selin Y.", role: "Franchise Ortağı — İzmir" },
-    { img: 8, stars: 5,
+    { avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=128&h=128&fit=crop&crop=face&q=80", stars: 5,
       quote: "Gıda sektöründe farklı markaları inceledim. Odundan'ı seçmemin sebebi tek ürün odağı ve marka disiplini. Bu netlik hem üretimi hem müşteri deneyimini kolaylaştırıyor.",
       author: "Cengiz A.", role: "Franchise Ortağı — İstanbul" },
-    { img: 31, stars: 5,
+    { avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=128&h=128&fit=crop&crop=face&q=80", stars: 5,
       quote: "İkinci şubemi açmayı planlıyorum. Sürdürülebilir bir model olduğuna inandım — marka güveni müşteri güvenine doğrudan yansıyor.",
       author: "Hande K.", role: "Franchise Ortağı — Bursa" },
-    { img: 45, stars: 5,
+    { avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=128&h=128&fit=crop&crop=face&q=80", stars: 5,
       quote: "Görsel kimlikten menü standardına kadar her şeyin tutarlı olması müşteriyi tekrar getiriyor. Bu markayı tercih etmek kolaydı.",
       author: "Taner B.", role: "Franchise Ortağı — Antalya" },
   ];
@@ -1373,7 +1385,7 @@
     const el = document.createElement('div');
     el.className = 'tcard';
     el.innerHTML =
-      `<img class="tcard-avatar" src="https://i.pravatar.cc/128?img=${d.img}" alt="${d.author}" loading="lazy">` +
+      `<img class="tcard-avatar" src="${d.avatar}" alt="${d.author}" loading="lazy">` +
       `<div class="tcard-stars">${'★'.repeat(d.stars)}</div>` +
       `<p class="tcard-quote">${d.quote}</p>` +
       `<div class="tcard-author">${d.author}</div>` +
@@ -1502,23 +1514,41 @@
   });
 })();
 
-/* ─────────────── VIDEO AUTOPLAY (iOS fallback) ─────────────── */
+/* ─────────────── VIDEO AUTOPLAY (iOS + Android fix) ─────────────── */
 (function () {
   const vid = document.getElementById('heroVideo');
   if (!vid) return;
-  // Explicit play() call — needed for iOS Low Power Mode & some Android
-  const tryPlay = () => {
+
+  let played = false;
+  function tryPlay() {
+    if (played) return;
     const p = vid.play();
     if (p !== undefined) {
-      p.catch(() => {
-        // Autoplay blocked — hide video, dark background remains
-        vid.style.display = 'none';
-      });
+      p.then(() => { played = true; })
+       .catch(() => {
+         // Autoplay blocked — background color stays, no broken UI
+         vid.style.display = 'none';
+       });
+    } else {
+      played = true; // old browser, sync play
     }
-  };
-  if (vid.readyState >= 2) { tryPlay(); }
-  else { vid.addEventListener('loadeddata', tryPlay, { once: true }); }
-  // Also handle load errors gracefully
+  }
+
+  // Android Chrome sometimes needs an explicit load() before play()
+  vid.load();
+
+  // Try on multiple events for maximum compatibility
+  ['loadedmetadata','loadeddata','canplay'].forEach(ev => {
+    vid.addEventListener(ev, tryPlay, { once: true });
+  });
+
+  // Fallback: try after a brief delay (handles Android data saver / slow 4G)
+  setTimeout(tryPlay, 800);
+
+  // If user interacts with the page, try playing (for strict autoplay policies)
+  document.addEventListener('touchstart', tryPlay, { once: true, passive: true });
+  document.addEventListener('click',      tryPlay, { once: true });
+
   vid.addEventListener('error', () => { vid.style.display = 'none'; }, { once: true });
 })();
 
@@ -1801,6 +1831,65 @@ document.getElementById('contactForm').addEventListener('submit', function (e) {
     this.reset();
   }, 3200);
 });
+
+/* ─────────────── GLOBAL BACKGROUND EMBERS ─────────────── */
+(function () {
+  const canvas = document.getElementById('bgEmbers');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let W, H;
+
+  function resize() {
+    W = canvas.width  = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize, { passive: true });
+
+  const COUNT = window.innerWidth < 768 ? 18 : 32;
+
+  class BgEmber {
+    constructor() { this.reset(true); }
+    reset(init) {
+      this.x  = Math.random() * W;
+      this.y  = init ? Math.random() * H : H + 8;
+      this.r  = Math.random() * 1.4 + 0.4;
+      this.vy = -(Math.random() * 0.6 + 0.25);
+      this.vx = (Math.random() - 0.5) * 0.35;
+      this.life = 0;
+      this.maxLife = Math.random() * 320 + 180;
+      this.hue = Math.random() * 22; // 0–22: red-orange-amber
+    }
+    update() {
+      this.x  += this.vx + Math.sin(this.life * 0.04) * 0.18;
+      this.y  += this.vy;
+      this.life++;
+      if (this.life > this.maxLife || this.y < -10) this.reset(false);
+    }
+    draw() {
+      const t   = this.life / this.maxLife;
+      const alpha = t < 0.15 ? t / 0.15 : t > 0.7 ? (1 - t) / 0.3 : 1;
+      ctx.save();
+      ctx.globalAlpha = alpha * 0.55;
+      ctx.fillStyle = `hsl(${20 + this.hue}, 100%, 65%)`;
+      ctx.shadowColor = `hsl(${20 + this.hue}, 100%, 60%)`;
+      ctx.shadowBlur = this.r * 4;
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+  }
+
+  const embers = Array.from({ length: COUNT }, () => new BgEmber());
+
+  function loop() {
+    ctx.clearRect(0, 0, W, H);
+    embers.forEach(e => { e.update(); e.draw(); });
+    requestAnimationFrame(loop);
+  }
+  loop();
+})();
 </script>
 </body>
 </html>
